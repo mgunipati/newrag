@@ -1,0 +1,61 @@
+{
+  "experiment_id": "EXP997",
+  "experiment_name": "Polymer Stability Study - Batch P997",
+  "study_date": "2025-04-18",
+  "department": "R&D - Materials Science",
+  "status": "Completed",
+  "business_owner": "R&D Operations",
+  "primary_objective": "Evaluate polymer stability under elevated temperature and humidity conditions.",
+  "critical_parameters": {
+    "critical_temperature": {
+      "value": 72.5,
+      "unit": "Celsius",
+      "defined_limit_min": 68.0,
+      "defined_limit_max": 75.0
+    },
+    "humidity": {
+      "value": 48.0,
+      "unit": "%RH",
+      "defined_limit_min": 40.0,
+      "defined_limit_max": 55.0
+    }
+  },
+  "stakeholders": [
+    {
+      "role": "Research Scientist",
+      "name": "Dr. Asha Raman",
+      "team": "R&D"
+    },
+    {
+      "role": "Process Engineer",
+      "name": "Michael Torres",
+      "team": "Manufacturing Engineering"
+    },
+    {
+      "role": "Quality Analyst",
+      "name": "Priya Shah",
+      "team": "Quality"
+    },
+    {
+      "role": "Operations Reviewer",
+      "name": "Daniel Kim",
+      "team": "Operations"
+    }
+  ],
+  "s3_path": "s3://enterprise-experiment-intelligence/raw/EXP997/",
+  "documents": [
+    "process_report.pdf",
+    "temperature_log.xlsx",
+    "stakeholder_notes.docx",
+    "anomaly_report.pdf"
+  ],
+  "rag_tags": [
+    "polymer",
+    "stability",
+    "temperature",
+    "humidity",
+    "quality",
+    "anomaly"
+  ],
+  "created_for": "Enterprise Experiment Intelligence Platform demo"
+}
